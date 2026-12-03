@@ -13,6 +13,8 @@ public class Stuck : MonoBehaviour
     private int spamClicksAmount = 0;
     private bool playerStuck = false;
 
+    public GhostsManager ghostsManager;
+
     void Update()
     {
         if (playerStuck)
@@ -58,5 +60,7 @@ public class Stuck : MonoBehaviour
         player.linearVelocity = Vector3.zero;
 
         player.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
+
+        ghostsManager.TriggerGhost();
     }
 }
