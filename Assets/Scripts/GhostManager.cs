@@ -46,6 +46,7 @@ public class GhostManager : MonoBehaviour
         GameObject randomGhost = ghostPrefabs[Random.Range(0, ghostPrefabs.Length)];
 
         currentGhost = Instantiate(randomGhost, ghostSpawnPoints[randomSpawnPos].position, ghostSpawnPoints[randomSpawnPos].rotation);
+        Debug.Log("Ghost has been spawned");
     }
 
     void Update()

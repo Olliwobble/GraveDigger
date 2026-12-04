@@ -62,5 +62,6 @@ public class Stuck : MonoBehaviour
         player.AddForce(Vector3.up * jumpForce, ForceMode.Impulse);
 
         ghostManager.SpawnGhost();
+        Debug.Log("Ghost Spawn triggered");
     }
 }
