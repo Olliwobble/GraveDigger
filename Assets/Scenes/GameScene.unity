@@ -6216,6 +6216,7 @@ MonoBehaviour:
   player: {fileID: 618890251}
   sinkingSpeed: 0.1
   jumpForce: 5
+  ghostManager: {fileID: 0}
 --- !u!65 &440312597
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -7487,6 +7488,7 @@ MonoBehaviour:
   player: {fileID: 618890251}
   sinkingSpeed: 0.1
   jumpForce: 5
+  ghostManager: {fileID: 0}
 --- !u!65 &565569242
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -11368,6 +11370,7 @@ MonoBehaviour:
   player: {fileID: 618890251}
   sinkingSpeed: 0.1
   jumpForce: 5
+  ghostManager: {fileID: 0}
 --- !u!65 &921515909
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -12911,6 +12914,7 @@ MonoBehaviour:
   player: {fileID: 618890251}
   sinkingSpeed: 0.1
   jumpForce: 5
+  ghostManager: {fileID: 0}
 --- !u!65 &1067013854
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -20690,6 +20694,7 @@ MonoBehaviour:
   player: {fileID: 618890251}
   sinkingSpeed: 0.1
   jumpForce: 5
+  ghostManager: {fileID: 0}
 --- !u!65 &1803933839
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -23503,6 +23508,7 @@ MonoBehaviour:
   player: {fileID: 618890251}
   sinkingSpeed: 0.1
   jumpForce: 5
+  ghostManager: {fileID: 0}
 --- !u!65 &2029298786
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -24521,6 +24527,7 @@ MonoBehaviour:
   player: {fileID: 618890251}
   sinkingSpeed: 0.1
   jumpForce: 5
+  ghostManager: {fileID: 0}
 --- !u!65 &2141775060
 BoxCollider:
   m_ObjectHideFlags: 0
